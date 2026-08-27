@@ -2,6 +2,9 @@
 
 A full-stack CRUD application built with Node.js, Express.js, MongoDB (Mongoose), Multer, and EJS, styled with Bootstrap 5 and custom CSS.
 
+# Code Walkthrough
+https://drive.google.com/file/d/1ImELd_vejJGOSygGZqczbQZU-tZDKsjv/view?usp=sharing
+
 ## Project Structure
 
 ```
