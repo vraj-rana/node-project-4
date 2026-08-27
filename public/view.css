@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lora", serif;
+}
+
+body {
+    background: #f5f1e8;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.header h1 {
+    color: #4b3621;
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #7a6b58;
+    font-size: 18px;
+}
+
+.add-btn {
+    text-decoration: none;
+    background: #6f4e37;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: #5a3f2c;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.book-card {
+    background: #fffdf8;
+    border: 2px solid #d8cbb3;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+.card-top h2 {
+    color: #4b3621;
+    font-size: 26px;
+}
+
+.price {
+    background: #2d6a4f;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.author {
+    color: #6f4e37;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+.description {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.actions a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.view-btn {
+    background: #3498db;
+}
+
+.view-btn:hover {
+    background: #2980b9;
+}
+
+.edit-btn {
+    background: #f39c12;
+}
+
+.edit-btn:hover {
+    background: #d68910;
+}
+
+.delete-btn {
+    background: #c0392b;
+}
+
+.delete-btn:hover {
+    background: #a93226;
+}
+
+.empty-state {
+    background: #fffdf8;
+    border: 2px solid #d8cbb3;
+    border-radius: 12px;
+    padding: 50px;
+    text-align: center;
+}
+
+.empty-state h2 {
+    color: #4b3621;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: #7a6b58;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header h1 {
+        font-size: 34px;
+    }
+
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, serif;
+}
+
+body {
+    background: #f5f1e8;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.book-details-container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.top-bar {
+    margin-bottom: 20px;
+}
+
+.back-btn {
+    text-decoration: none;
+    background: #6f4e37;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+.back-btn:hover {
+    background: #5a3f2c;
+}
+
+.book-details-card {
+    background: #fffdf8;
+    border: 2px solid #d8cbb3;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.book-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.book-title {
+    color: #4b3621;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.book-author {
+    color: #6f4e37;
+    font-size: 20px;
+}
+
+.price-badge {
+    background: #2d6a4f;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.divider {
+    height: 2px;
+    background: #d8cbb3;
+    margin: 30px 0;
+}
+
+.description-section h2 {
+    color: #4b3621;
+    margin-bottom: 15px;
+}
+
+.description-section p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.action-buttons {
+    margin-top: 35px;
+    display: flex;
+    gap: 15px;
+}
+
+.edit-btn,
+.delete-btn {
+    text-decoration: none;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.edit-btn {
+    background: #f39c12;
+}
+
+.edit-btn:hover {
+    background: #d68910;
+}
+
+.delete-btn {
+    background: #c0392b;
+}
+
+.delete-btn:hover {
+    background: #a93226;
+}
+
+@media (max-width: 768px) {
+    .book-header {
+        flex-direction: column;
+    }
+
+    .book-title {
+        font-size: 32px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+}
